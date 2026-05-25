@@ -1,0 +1,363 @@
+{
+  "brand": {
+    "name": "SystemSavvy, LLC",
+    "positioning": "SystemSavvy is a business optimization and technology consulting brand focused on helping businesses streamline operations, improve workflows, use AI more effectively, and make better use of systems, data, and automation.",
+    "personality": [
+      "Strategic",
+      "Clear",
+      "Efficient",
+      "Professional",
+      "Modern",
+      "Practical",
+      "Trustworthy",
+      "Systems-focused",
+      "Growth-minded",
+      "Helpful",
+      "Approachable"
+    ],
+    "avoid": [
+      "Overly futuristic",
+      "Too playful",
+      "Robotic",
+      "Neon-heavy",
+      "Corporate and cold",
+      "Cluttered",
+      "Generic tech startup"
+    ]
+  },
+  "logo": {
+    "description": "The SystemSavvy logo includes a dark navy gear for systems and operations, a bar chart for reporting and measurable growth, and a bright blue upward arrow for optimization, progress, and profitability. The serif-style wordmark gives the brand an established and professional feel.",
+    "usage": {
+      "use_on": [
+        "Cover page",
+        "Copyright page",
+        "Bonus toolkit opener",
+        "Final CTA page"
+      ],
+      "optional_use_on": [
+        "Chapter opener pages",
+        "Footer on major section pages"
+      ],
+      "rules": [
+        "Do not place the large logo on every page.",
+        "Use a white card or clean background when needed so the logo remains readable.",
+        "Keep logo placement clean and intentional."
+      ]
+    }
+  },
+  "colors": {
+    "primary": {
+      "midnight_navy": {
+        "hex": "#071D39",
+        "uses": [
+          "Main headings",
+          "Cover backgrounds",
+          "Chapter divider pages",
+          "Footer bars",
+          "Strong contrast sections",
+          "Premium branded sections"
+        ]
+      },
+      "growth_blue": {
+        "hex": "#418DE9",
+        "uses": [
+          "Buttons",
+          "Arrows",
+          "Links",
+          "Accent lines",
+          "Icons",
+          "Highlights",
+          "Prompt card borders",
+          "Call-to-action elements"
+        ]
+      }
+    },
+    "supporting": {
+      "deep_ink": {
+        "hex": "#02071C",
+        "uses": [
+          "Main body text",
+          "High-contrast text",
+          "Dark icon accents"
+        ]
+      },
+      "steel_blue_gray": {
+        "hex": "#4B5C73",
+        "uses": [
+          "Secondary text",
+          "Subheadings",
+          "Borders",
+          "Muted design elements"
+        ]
+      },
+      "light_steel": {
+        "hex": "#94A6BB",
+        "uses": [
+          "Dividers",
+          "Table borders",
+          "Light background graphics",
+          "Subtle icons"
+        ]
+      },
+      "ice_blue": {
+        "hex": "#CFDDEB",
+        "uses": [
+          "Prompt boxes",
+          "Worksheet sections",
+          "Soft callout backgrounds",
+          "Highlight panels"
+        ]
+      },
+      "off_white": {
+        "hex": "#F7F9FC",
+        "uses": [
+          "Page backgrounds",
+          "Content cards",
+          "Alternate section backgrounds"
+        ]
+      },
+      "white": {
+        "hex": "#FFFFFF",
+        "uses": [
+          "Clean page backgrounds",
+          "Text on navy backgrounds",
+          "Logo cards",
+          "High-contrast sections"
+        ]
+      }
+    },
+    "usage_rules": [
+      "Use Midnight Navy and White as the foundation.",
+      "Use Growth Blue as the main accent color, not as the dominant background color.",
+      "Use Ice Blue and Off-White for worksheets, prompt examples, and callout boxes.",
+      "Use Deep Ink for readable body text.",
+      "Avoid using too many colors on one page. Most pages should use White or Off-White background, Navy headings, Deep Ink body text, Growth Blue accents, and Ice Blue callout boxes."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "primary_heading": {
+        "name": "Roboto Slab Bold",
+        "uses": [
+          "Ebook title",
+          "Cover title",
+          "Chapter titles",
+          "Major section headers"
+        ]
+      },
+      "secondary_heading": {
+        "name": "Open Sans Bold",
+        "uses": [
+          "Section headings",
+          "Subheadings",
+          "Callout titles",
+          "Worksheet labels"
+        ]
+      },
+      "body": {
+        "name": "Open Sans Regular",
+        "uses": [
+          "Paragraph text",
+          "Explanations",
+          "Instructions",
+          "Lists",
+          "Captions"
+        ]
+      },
+      "prompt_code": {
+        "name": "Roboto Mono",
+        "uses": [
+          "Prompt cards",
+          "Copy-and-paste AI examples",
+          "Template blocks",
+          "Workflow snippets"
+        ]
+      }
+    },
+    "fallbacks": {
+      "primary_heading": [
+        "Merriweather Bold",
+        "Georgia Bold",
+        "Libre Baskerville Bold",
+        "Arvo Bold"
+      ],
+      "body": [
+        "Source Sans",
+        "Lato",
+        "Arial",
+        "Adobe Clean"
+      ],
+      "prompt_code": [
+        "Courier Prime",
+        "IBM Plex Mono",
+        "Space Mono"
+      ]
+    },
+    "rules": [
+      "Use large, bold headings with generous spacing.",
+      "Keep body text clean and easy to scan.",
+      "Avoid long dense paragraphs.",
+      "Use section breaks, callout boxes, prompt cards, and worksheets to make the content feel like a practical playbook."
+    ]
+  },
+  "ebook": {
+    "title": "Stop Using AI Like Google",
+    "subtitle": "How to Turn AI into Your Personal Strategy, Content, and Productivity Partner",
+    "optional_descriptor": "A Practical AI Playbook for Working Smarter, Creating Faster, and Thinking Better",
+    "design_direction": "Premium business optimization playbook. Clean, practical, modern, professional, and focused on value rather than AI hype.",
+    "visual_themes": [
+      "Strategy",
+      "Workflow",
+      "AI productivity",
+      "Business systems",
+      "Automation",
+      "Content planning",
+      "Decision-making",
+      "Growth",
+      "Operational clarity"
+    ],
+    "preferred_visual_elements": [
+      "Arrows",
+      "Workflow cards",
+      "Strategy boards",
+      "Search bars transforming into action plans",
+      "Dashboards",
+      "Checklists",
+      "Process diagrams",
+      "Content calendars",
+      "Clean icons",
+      "Subtle geometric shapes"
+    ],
+    "avoid_visual_elements": [
+      "Cartoon robots",
+      "Neon AI graphics",
+      "Overly futuristic backgrounds",
+      "Busy tech patterns",
+      "Generic stock-photo business people",
+      "Cluttered layouts"
+    ],
+    "cover_style": {
+      "background": "#071D39",
+      "title_text": "#FFFFFF",
+      "accent": "#418DE9",
+      "logo_treatment": "Place the logo near the top or bottom. If the logo is hard to see on navy, place it inside a white rounded rectangle or white card.",
+      "structure": [
+        "Top: SystemSavvy logo",
+        "Middle: ebook title",
+        "Below title: subtitle",
+        "Small label: Practical AI Playbook",
+        "Bottom: By Jamie Russen or SystemSavvy, LLC"
+      ]
+    },
+    "footer": "Stop Using AI Like Google | SystemSavvy, LLC"
+  },
+  "page_templates": [
+    "Cover Page",
+    "Copyright / Disclaimer Page",
+    "Table of Contents",
+    "Introduction Opener",
+    "Chapter Opener",
+    "Standard Content Page",
+    "Prompt Card Page",
+    "Weak Prompt vs. Better Prompt Page",
+    "Exercise / Worksheet Page",
+    "Checklist Page",
+    "Framework Page",
+    "Bonus Toolkit Opener",
+    "Final CTA Page"
+  ],
+  "components": {
+    "prompt_card": {
+      "title": "Try This Prompt",
+      "background_options": [
+        "#CFDDEB",
+        "#F7F9FC"
+      ],
+      "border_or_accent": "#418DE9",
+      "title_color": "#071D39",
+      "text_color": "#02071C",
+      "font": "Roboto Mono"
+    },
+    "weak_vs_better_prompt": {
+      "layout": "Two-column comparison",
+      "left_column": {
+        "title": "Weak Prompt",
+        "background": "White or light gray card",
+        "border": "Muted border",
+        "accent": "#4B5C73"
+      },
+      "right_column": {
+        "title": "Better Prompt",
+        "background": "#CFDDEB",
+        "border": "#418DE9",
+        "emphasis": "The Better Prompt side should feel more polished and valuable."
+      }
+    },
+    "worksheet": {
+      "title": "Your Turn",
+      "fields": [
+        "Goal",
+        "Context",
+        "Prompt to try",
+        "What AI gave me",
+        "How I improved it",
+        "Final result"
+      ],
+      "style": "Soft background boxes with navy labels and blue accents."
+    },
+    "framework_page": {
+      "title": "The P.A.R.T.N.E.R. Framework",
+      "background": "#071D39",
+      "text_color": "#FFFFFF",
+      "accent": "#418DE9",
+      "items": [
+        "P — Provide context",
+        "A — Assign a role",
+        "R — Request a specific output",
+        "T — Test the response",
+        "N — Narrow the next step",
+        "E — Edit with your judgment",
+        "R — Repeat the workflow"
+      ]
+    },
+    "callout_boxes": {
+      "quick_win": {
+        "background": "#F7F9FC",
+        "accent_line": "#418DE9",
+        "heading": "#071D39"
+      },
+      "common_mistake": {
+        "background": "#FFFFFF",
+        "border": "#94A6BB",
+        "heading": "#071D39"
+      },
+      "key_takeaway": {
+        "background": "#CFDDEB",
+        "heading": "#071D39",
+        "accent": "#418DE9"
+      }
+    },
+    "final_cta": {
+      "background": "#071D39",
+      "headline": "Ready to Use AI More Strategically?",
+      "body": "If you want help applying AI to your business, workflows, content, or productivity systems, SystemSavvy can help.",
+      "button_text": "Book a Free Optimization Assessment",
+      "url": "getsystemsavvy.com/free",
+      "button_color": "#418DE9",
+      "text_color": "#FFFFFF",
+      "logo_treatment": "Include the SystemSavvy logo prominently, preferably on a white card for contrast."
+    }
+  },
+  "design_summary": {
+    "primary_color": "#071D39",
+    "accent_color": "#418DE9",
+    "body_text_color": "#02071C",
+    "soft_background": "#F7F9FC",
+    "callout_background": "#CFDDEB",
+    "heading_font": "Roboto Slab Bold",
+    "body_font": "Open Sans Regular",
+    "prompt_font": "Roboto Mono",
+    "design_style": "Premium business optimization playbook",
+    "visual_theme": "Systems, strategy, workflows, AI productivity, and growth"
+  }
+}
